@@ -1,0 +1,49 @@
+{
+  "policies": [
+    {
+      "name": "Aurora Shield Plus",
+      "premium": 189,
+      "medical": 500000,
+      "baggage": 3000,
+      "cancellation": 10000,
+      "deductible": 0,
+      "assistance": true
+    },
+    {
+      "name": "Budget Trip Basic",
+      "premium": 59,
+      "medical": 50000,
+      "baggage": 800,
+      "cancellation": 1500,
+      "deductible": 250,
+      "assistance": false
+    },
+    {
+      "name": "Nomad Care Annual",
+      "premium": 320,
+      "medical": 250000,
+      "baggage": 2000,
+      "cancellation": 5000,
+      "deductible": 100,
+      "assistance": true
+    },
+    {
+      "name": "Family Voyage",
+      "premium": 240,
+      "medical": 300000,
+      "baggage": 4000,
+      "cancellation": 8000,
+      "deductible": 50,
+      "assistance": true
+    },
+    {
+      "name": "Backpacker Lite",
+      "premium": 95,
+      "medical": 100000,
+      "baggage": 1200,
+      "cancellation": 2500,
+      "deductible": 500,
+      "assistance": true
+    }
+  ]
+}
